@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <title>Laíssa Vitória | Desenvolvedora Fullstack</title>
+    <link rel="shortcut icon" href="Favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+</head>
+
+
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      },
+    });
+  });
+</script>
+  
+
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Laíssa Vitória</div>
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <section id="inicio">
+  <div class="hero-container">
+    
+    <div class="hero-text">
+      <span class="tag">Desenvolvedora Fullstack</span>
+
+      <h1>
+        Construindo experiências digitais
+        com foco em <span class="destaque">Backend Java</span>
+      </h1>
+
+      <p>
+        Desenvolvimento de aplicações modernas, seguras e escaláveis,
+        unindo performance, organização e design funcional.
+      </p>
+
+      <div class="hero-botoes">
+        <a href="#projetos" class="botao-principal">Ver Projetos</a>
+        <a href="#contato" class="botao-secundario">Fale Comigo</a>
+      </div>
+    </div>
+
+    <div class="hero-imagem">
+      <img src="laissa.jpg" alt="Foto de Laíssa Vitória">
+    </div>
+
+  </div>
+</section>
+    
+    <section id="sobre" class="sobre-section">
+  <div class="sobre-container">
+    
+    <span class="sobre-tag">Sobre mim</span>
+
+    
+      <P><h2> Transformando curiosidade em </P </h2>
+      <span class="destaque"> PROPÓSITO PROFISSIONAL </span>
+    </h2>
+
+    <p>
+      Desde criança sempre fui curiosa sobre tecnologia. Gostava de entender 
+      como as coisas funcionavam, explorar computadores e descobrir novas 
+      possibilidades no mundo digital.
+    </p>
+
+    <p>
+      Sou estudante de <strong>Engenharia de Software</strong> e estou em 
+      constante evolução, aprimorando minhas habilidades técnicas e 
+      desenvolvendo projetos práticos com foco em <strong>Backend Java</strong>.
+    </p>
+
+    <p>
+      Acredito que tecnologia vai além de código, ela é sobre criar soluções, 
+      resolver problemas reais e gerar impacto positivo. Estou sempre 
+      aprendendo, praticando e buscando novos desafios.
+    </p>
+
+  </div>
+</section>
+
+    <section id="certificados">
+  <div class="certificados-container">
+    <h2>Certificados</h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        
+        <div class="swiper-slide">
+          <div class="certificado-card">
+            <img src="projetos/udemy.jpg" alt="Certificado Java Backend">
+            <div class="certificado-info">
+              <h3>Java Backend - Spring Boot e JPA</h3>
+              <p>Udemy</p>
+              <span>2026</span>
+              <a href="projetos/udemy.jpg" target="_blank">Ver Certificado</a>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="swiper-slide">
+          <div class="certificado-card">
+            <img src="projetos/javaa,jpg.jpg" alt="Java Developer">
+            <div class="certificado-info">
+              <h3>Java Developer</h3>
+              <p>Fiap</p>
+              <span>2025</span>
+              <a href="projetos/javaa,jpg.jpg" target="_blank">Ver Certificado</a>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="swiper-slide">
+          <div class="certificado-card">
+            <img src="projetos/FiapCiber.jpg" alt="Cibersecurity">
+            <div class="certificado-info">
+              <h3>Cybersecurity</h3>
+              <p>Fiap</p>
+              <span>2025</span>
+              <a href="projetos/FiapCiber.jpg" target="_blank">Ver Certificado</a>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="swiper-slide">
+          <div class="certificado-card">
+            <img src="projetos/Cisco.jpg" alt="Introdução à Cibersegurança">
+            <div class="certificado-info">
+              <h3>Introdução à Cibersegurança</h3>
+              <p>Cisco</p>
+              <span>2025</span>
+              <a href="projetos/Cisco.jpg" target="_blank">Ver Certificado</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+      
+      <div class="swiper-pagination"></div>
+
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="servicos-container">
+    <h2>O que eu faço</h2>
+
+    <div class="servicos-grid">
+
+      <div class="servico-card">
+        <h3>Backend Java</h3>
+        <p>Desenvolvimento de APIs seguras, organizadas e escaláveis utilizando boas práticas e arquitetura limpa.</p>
+      </div>
+
+      <div class="servico-card">
+        <h3>Frontend Moderno</h3>
+        <p>Interfaces responsivas e funcionais, priorizando experiência do usuário e performance.</p>
+      </div>
+
+      <div class="servico-card">
+        <h3>Banco de Dados</h3>
+        <p>Modelagem estruturada e otimizada com foco em integridade e eficiência.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+    
+    <section id="habilidades">
+  <div class="skills-container">
+    <h2>Minhas Habilidades</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <i class="fa-brands fa-java"></i>
+        <span>Java</span>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-solid fa-database"></i>
+        <span>MySQL</span>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-html5"></i>
+        <span>HTML</span>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-css3-alt"></i>
+        <span>CSS</span>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-js"></i>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-git-alt"></i>
+        <span>Git</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    
+    <section id="projetos">
+        <h2>Projetos</h2>
+  
+  <div class="card">
+  <div class="card-conteudo">
+    <span class="tag-projeto">Frontend</span>
+
+    <h3>Site Institucional - Dra. Isabel</h3>
+
+    <p>
+      Site institucional desenvolvido com foco em apresentação profissional,
+      navegação clara e design moderno. Projeto responsivo publicado na web.
+    </p>
+
+    <div class="tecnologias">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Responsividade</span>
+      <span>Deploy Vercel</span>
+    </div>
+
+    <div class="card-botoes">
+    
+      <a href="https://drisabel.vercel.app/" class="btn-github" target="_blank">
+         <i class="fa-brands fa-"></i> Ver projeto
+      </a>
+    </div>
+  </div>
+</div>
+  
+  <div class="card">
+    <div class="card-conteudo">
+      <span class="tag-projeto backend">Backend</span>
+      <h3>API de Cadastro</h3>
+
+      <p>
+        API REST desenvolvida com Java e Spring Boot
+        para gerenciamento de usuários, incluindo
+        operações CRUD e integração com banco de dados.
+      </p>
+
+      <div class="tecnologias">
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>MySQL</span>
+        <span>REST</span>
+      </div>
+
+      <a href="https://github.com/viicmartns/usuarioapi" class="btn-github" target="_blank">
+   Ver no GitHub
+</a>
+    </div>
+  </div>
+
+</div>
+
+        </div>
+    </section>
+
+    
+    <section id="contato">
+  <h2>Contatos</h2>
+
+  <div class="contato-container">
+
+    <div class="contato-card">
+      <i class="fa-solid fa-envelope"></i>
+      <h3>E-mail</h3>
+      <p>laissavitoriasantos.ce@gmail.com</p>
+    </div>
+
+    <div class="contato-card">
+      <i class="fa-brands fa-linkedin-in"></i>
+      <h3>LinkedIn</h3>
+      <p>linkedin.com/in/laissavitoria/</p>
+    </div>
+
+    <div class="contato-card">
+      <i class="fa-brands fa-github"></i>
+      <h3>Github</h3>
+      <p>github.com/viicmartns</p>
+    </div>
+
+  </div>
+</section>
+
+    
+
+
+    <footer>
+        © 2026 Laíssa Vitória - Todos os direitos reservados
+    </footer>
+
+</body>
+</html>
